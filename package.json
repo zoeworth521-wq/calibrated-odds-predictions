@@ -1,0 +1,16 @@
+{
+  "name": "calibrated-odds-predictions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Calibrated Odds: low-volatility prediction market trading engine optimized for MPPM(gamma=10) on predicted.gg",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node src/bot.mjs",
+    "bind": "node src/bind.mjs",
+    "test": "node --test tests/unit.test.mjs",
+    "backtest": "node tests/backtest.mjs"
+  }
+}

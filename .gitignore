@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.log
+tmp-out/
+state.json
+*.tmp.*
